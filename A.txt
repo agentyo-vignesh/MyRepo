@@ -5,3 +5,48 @@ Working Directory---> Staging Area ----> Local Repository ---> Remote repository
 
 
 Hio Helow this is myu secsknjn
+
+
+TOday class completed topics 
+
+
+
+git init - initialize the repo
+git add . - 
+git commit -m "Commit Message"
+git status
+git log 
+git log --oneline
+git remote add
+git push 
+git remote -v
+
+
+
+
+pull 
+fetch
+clone
+
+conflict
+branching strategies
+Vignehs added something new 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
